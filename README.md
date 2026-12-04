@@ -4,9 +4,11 @@
 
 ### **Under Review at ISBI 2027**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01070-b31b1b.svg)](http://arxiv.org/abs/2612.01070)
+
 [Soumitri Chattopadhyay](https://soumitri2001.github.io)<sup>1</sup> · [Yujie Wang](https://yujiewang.info/)<sup>2</sup> · [Debabrata Mandal](https://codejaeger.github.io/)<sup>2</sup> · [Başar Demir](https://basardemir.com)<sup>1</sup> · [Marc Niethammer](https://scholar.google.com/citations?hl=en&user=KqtBi6MAAAAJ&view_op=list_works&sortby=pubdate)<sup>1</sup> · [Praneeth Chakravarthula](https://www.cs.unc.edu/~cpk/)<sup>2</sup>
 
-<sup>1</sup>[UCSD Biomedical Image Analysis Group](https://cseweb.ucsd.edu/~mniethammer/) &nbsp;&nbsp;|&nbsp;&nbsp; <sup>2</sup>[UNC Visual Computing and AI Lab](https://unc-vcail.github.io/)
+<sup>1</sup>[UCSD Biomedical Image Analysis Group](https://cseweb.ucsd.edu/~mniethammer/) &nbsp;&nbsp;|&nbsp;&nbsp; <sup>2</sup>[UNC Visual Computing and AI Lab](https://www.visualcomputing.ai/)
 
 </div>
 
